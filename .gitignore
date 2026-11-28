@@ -5,3 +5,7 @@ node_modules/
 .env
 .venv/
 __pycache__/
+
+# 本地仓库内全部文件（按要求）
+README.md
+.gitignore
